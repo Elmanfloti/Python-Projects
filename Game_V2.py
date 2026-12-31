@@ -147,7 +147,7 @@ if load_choice == "yes":
     player.load()
 
 #Enemy 1
-enemy1 = Enemy("Goblin", 10, 90)
+enemy1 = Enemy("Goblin", 15, 100)
 while player.health > 0 and enemy1.health > 0:
     player.attacks(30, enemy1)
     if enemy1.health > 0:
@@ -162,11 +162,11 @@ if player.health > 0:
 #Enemy 2
 if player.health > 0:
 
-    enemy2 = Enemy("Ork", 20, 200)
+    enemy2 = Enemy("Ork", 30, 250)
     while player.health > 0 and enemy2.health > 0:
         player.attacks(10, enemy2)
         if enemy2.health > 0:
-            enemy2.attacks(20, player)
+            enemy2.attacks(30, player)
         print(f"{player.name}: {player.health} HP | {enemy2.name}: {max(0, enemy2.health)} HP")
     player.kill(enemy2, 1)
     enemy2.kill(player)
@@ -177,7 +177,7 @@ if player.health > 0:
 #Enemy 3
 if player.health > 0:
 
-    enemy3 = Enemy("Dragon", 50, 100)
+    enemy3 = Enemy("Dragon", 50, 170)
     while player.health > 0 and enemy3.health > 0:
         player.attacks(10, enemy3)
         if enemy3.health > 0:
